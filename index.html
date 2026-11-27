@@ -341,7 +341,7 @@
 
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props="{&quot;motionEnabled&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Motion&quot;},&quot;floatIntensity&quot;:{&quot;editor&quot;:&quot;range&quot;,&quot;default&quot;:1,&quot;min&quot;:0,&quot;max&quot;:1.5,&quot;step&quot;:0.1,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Motion&quot;},&quot;watchSize&quot;:{&quot;editor&quot;:&quot;range&quot;,&quot;default&quot;:720,&quot;min&quot;:560,&quot;max&quot;:860,&quot;step&quot;:20,&quot;unit&quot;:&quot;px&quot;,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Layout&quot;}}">
-const L = "https://id-preview--3e9da503-5b01-4593-83b4-e3002bc8fd06.lovable.app/__l5e/assets-v1/";
+const L = "public/images/categories/";
 
 const CATS = [
   { position: 1, title: "Cruises & Voyages", id: "1f821abd-2a77-4efd-8f26-090d6760d466", file: "cat-1.jpg", alt: "Cruise ship sailing on a calm ocean at golden hour", url: "https://v2.app.moguplatform.com/catalogs/substantial-zoo-26432" },
@@ -468,7 +468,7 @@ class Component extends DCLogic {
         title: c.title,
         alt: c.alt,
         url: c.url,
-        image: L + c.id + "/" + c.file,
+        image: L + c.file,
         wrapStyle: {
           position: "absolute",
           left: (50 + Math.cos(ang) * R) + "%",
