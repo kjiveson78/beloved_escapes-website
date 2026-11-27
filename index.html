@@ -22,22 +22,27 @@
 
 <!-- Core SEO -->
 <title>Beloved Escapes | Personalised Luxury & Specialist Travel</title>
-<meta name="description" content="Beloved Escapes creates thoughtfully planned holidays, cruises and specialist travel experiences for UK travellers. Escape Beautifully with personal travel support." />
+<meta name="description" content="Beloved Escapes creates thoughtfully planned holidays, cruises and specialist travel experiences for travellers in Great Britain. Escape Beautifully with personal travel support." />
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
 <meta name="googlebot" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
 <link rel="canonical" href="https://belovedescapes.co.uk/" />
+
+<!-- Icons -->
+<link rel="icon" href="favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="32x32" href="public/images/favicon-32.png" />
+<link rel="apple-touch-icon" href="public/images/apple-touch-icon.png" />
 
 <!-- Social sharing -->
 <meta property="og:type" content="website" />
 <meta property="og:locale" content="en_GB" />
 <meta property="og:site_name" content="Beloved Escapes" />
-<meta property="og:title" content="Beloved Escapes | Escape Beautifully" />
-<meta property="og:description" content="Thoughtfully planned holidays, cruises and specialist travel experiences for UK travellers." />
+<meta property="og:title" content="Beloved Escapes | Personalised Luxury & Specialist Travel" />
+<meta property="og:description" content="Thoughtfully planned holidays, cruises and specialist travel experiences for travellers in Great Britain." />
 <meta property="og:url" content="https://belovedescapes.co.uk/" />
 <meta property="og:image" content="https://belovedescapes.co.uk/public/images/pocket-watch.png" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Beloved Escapes | Escape Beautifully" />
-<meta name="twitter:description" content="Thoughtfully planned holidays, cruises and specialist travel experiences for UK travellers." />
+<meta name="twitter:title" content="Beloved Escapes | Personalised Luxury & Specialist Travel" />
+<meta name="twitter:description" content="Thoughtfully planned holidays, cruises and specialist travel experiences for travellers in Great Britain." />
 <meta name="twitter:image" content="https://belovedescapes.co.uk/public/images/pocket-watch.png" />
 
 <!-- Structured data: Schema.org -->
@@ -48,14 +53,37 @@
   "@id": "https://belovedescapes.co.uk/#travelagency",
   "name": "Beloved Escapes",
   "url": "https://belovedescapes.co.uk/",
-  "description": "Beloved Escapes provides personalised holiday, cruise and specialist travel planning for UK travellers.",
+  "logo": "https://belovedescapes.co.uk/public/images/pocket-watch.png",
+  "image": "https://belovedescapes.co.uk/public/images/pocket-watch.png",
+  "description": "Beloved Escapes provides personalised holiday, cruise and specialist travel planning for travellers in Great Britain.",
+  "email": "enquiries@belovedescapes.co.uk",
   "telephone": "+44 151 203 9633",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "16 Lower Green",
+    "addressLocality": "Wirral",
+    "postalCode": "CH49 8HR",
+    "addressCountry": "GB"
+  },
   "areaServed": {
-    "@type": "Country",
-    "name": "United Kingdom"
+    "@type": "AdministrativeArea",
+    "name": "Great Britain",
+    "containsPlace": [
+      {
+        "@type": "AdministrativeArea",
+        "name": "England"
+      },
+      {
+        "@type": "AdministrativeArea",
+        "name": "Scotland"
+      },
+      {
+        "@type": "AdministrativeArea",
+        "name": "Wales"
+      }
+    ]
   },
   "slogan": "Escape Beautifully",
-  "image": "https://belovedescapes.co.uk/public/images/pocket-watch.png",
   "identifier": [
     {
       "@type": "PropertyValue",
@@ -188,7 +216,7 @@
 
         <div style="flex:1 1 340px;position:relative;display:flex;justify-content:center;min-width:0">
           <div aria-hidden="true" style="{{ earthHalo }}"></div>
-          <video style="position:relative;width:min(100%,620px);aspect-ratio:1/1;object-fit:contain;mix-blend-mode:screen;filter:saturate(1.05) contrast(1.05);-webkit-mask-image:radial-gradient(circle at 50% 50%, #000 62%, rgba(0,0,0,0) 74%);mask-image:radial-gradient(circle at 50% 50%, #000 62%, rgba(0,0,0,0) 74%)" autoplay="{{ true }}" muted="{{ true }}" loop="{{ true }}" playsInline="{{ true }}" preload="metadata" poster="" ref="{{ earthVideoRef }}" aria-label="Earth rotating in space with an aircraft tracing a flight path">
+          <video style="position:relative;width:min(100%,620px);aspect-ratio:1/1;object-fit:contain;mix-blend-mode:screen;filter:saturate(1.05) contrast(1.05);-webkit-mask-image:radial-gradient(circle at 50% 50%, #000 62%, rgba(0,0,0,0) 74%);mask-image:radial-gradient(circle at 50% 50%, #000 62%, rgba(0,0,0,0) 74%)" autoplay="{{ true }}" muted="{{ true }}" loop="{{ true }}" playsInline="{{ true }}" preload="metadata" poster="public/images/posters/space-poster.webp" ref="{{ earthVideoRef }}" aria-label="Earth rotating in space with an aircraft tracing a flight path">
             <source src="public/videos/spinning-earth.mp4" type="video/mp4" />
           </video>
         </div>
